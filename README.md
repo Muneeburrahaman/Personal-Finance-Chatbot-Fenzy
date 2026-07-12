@@ -216,13 +216,9 @@ streamlit run streamlit_app.py
 | **Kivy** | Mobile apps | 📦 pip install | App stores |
 
 ###Screenshots
-<img width="2879" height="1330" alt="Screenshot 2025-08-30 114106" src="https://github.com/user-attachments/assets/f9a4d49b-b5b9-453d-b6e2-68e94ce04a33" />
+<img width="2879" height="1330" alt="Screenshot 2025-08-30 114106" src="https://github.com/user-attachments/assets/b627e023-86f1-4b54-828b-0c2d71bf2063" />
+<img width="2879" height="1437" alt="Screenshot 2025-08-31 232056" src="https://github.com/user-attachments/assets/6c689b14-2828-4bf9-aa35-4cbeeaa2448e" />
+<img width="2877" height="1337" alt="Screenshot 2025-08-31 231841" src="https://github.com/user-attachments/assets/9254908c-4b04-4794-a5f2-1de1b74eb14f" />
+<img width="2879" height="1332" alt="Screenshot 2025-08-31 231824" src="https://github.com/user-attachments/assets/073ad372-4f96-4c9f-82ea-a8fc3eea92ac" />
 
-| **Streamlit** | Prototyping | 📦 pip install | Cloud hosting |
 
-Choose the interface that best fits your needs! All frontends use the same powerful backend with OpenAI and Google Cloud integration.
-
-📚 **Detailed documentation**: See `frontend/README.md` for comprehensive setup and usage instructions.
-<img width="428" height="299" alt="Screenshot 2025-09-01 173906" src="https://github.com/user-attachments/assets/db4e7876-e2cb-4858-9511-06e158608bd6" />
-<img width="2877" height="1337" alt="Screenshot 2025-08-31 231841" src="https://github.com/user-attachments/assets/b91ef362-909d-4324-9a63-809aef23890c" />
-<img width="2879" height="1332" alt="Screenshot 2025-08-31 231824" src="https://github.com/user-attachments/assets/b4694c36-dae0-427d-bb17-f45b40a8b691" />
